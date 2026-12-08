@@ -345,6 +345,8 @@
     </style>
 <link href="manifest.json" rel="manifest"/>
 <link href="favicon.ico" rel="icon" type="image/x-icon"/>
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="theme-color" content="#007bff">
 </head>
 <body>
 <div id="passwordOverlay" style="display: none;">
@@ -3465,7 +3467,8 @@
                 printWindow.document.write('<h2>' + reportTitle + '</h2>');
                 printWindow.document.write('<h3>' + reportSubtitle + '</h3>');
                 printWindow.document.write(reportBodyHtml);
-                printWindow.document.write('</body></html>');
+                printWindow.document.write('<script src="./pwa-register.js" defer></script>
+</body></html>');
                 printWindow.document.close();
                 printWindow.print();
             } else {
